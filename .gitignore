@@ -1,0 +1,6 @@
+# Credenciais da hospedagem — nunca commitar
+config/db.producao.php
+
+# Arquivos enviados pelos usuários
+uploads/*
+!uploads/.htaccess
