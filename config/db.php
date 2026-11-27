@@ -5,9 +5,7 @@ const DB_NAME = 'proluz';
 const DB_USER = 'root';
 const DB_PASS = '';
 
-// Nome da pasta do projeto dentro de htdocs (sem barra no final).
-// Se você renomear a pasta, altere aqui também.
-const BASE_URL = '/proluz-site';
+const BASE_URL = '';
 
 function db(): PDO
 {
