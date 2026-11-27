@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cursos — ProLuz</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Top Banner -->
+  <div class="top-banner">
+    <p>Comece agora com 60% off 🔥</p>
+  </div>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">
+        <img src="img/logo.png" alt="ProLuz" height="32">
+      </a>
+      <nav class="nav-desktop">
+        <a href="index.html">Home</a>
+        <a href="sobre.html">Sobre</a>
+        <a href="cursos.html" class="active">Cursos</a>
+        <a href="contato.html">Contato</a>
+      </nav>
+      <div class="header-actions">
+        <a href="login.php" class="btn-login">Login</a>
+        <a href="registrar.php" class="btn-register">Registrar</a>
+      </div>
+      <button class="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Page Banner -->
+  <section class="page-banner">
+    <div class="container">
+      <h1>Nossos Cursos</h1>
+      <p>Escolha a formação ideal para alavancar sua carreira</p>
+    </div>
+  </section>
+
+  <!-- Filtros -->
+  <section class="cursos-filtros">
+    <div class="container">
+      <div class="filtro-bar">
+        <button class="filtro-btn active" data-filter="todos">Todos</button>
+        <button class="filtro-btn" data-filter="beginner">Iniciante</button>
+        <button class="filtro-btn" data-filter="intermediate">Intermediário</button>
+        <button class="filtro-btn" data-filter="advanced">Avançado</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Grid de Cursos -->
+  <section class="cursos-page">
+    <div class="container">
+      <div class="cursos-grid">
+
+        <!-- Curso 1 -->
+        <article class="curso-card" data-level="beginner">
+          <div class="curso-img">
+            <img src="img/curso1.png" alt="Desenvolvimento Web">
+            <span class="badge badge-beginner">Aulas ao vivo</span>
+            <span class="badge badge-parcela">Até 12x sem juros</span>
+          </div>
+          <div class="curso-info">
+            <span class="badge-nivel beginner">Iniciante</span>
+            <h3>Desenvolvimento Web</h3>
+            <div class="curso-detalhes">
+              <span class="curso-detalhe-item">🕐 40h</span>
+              <span class="curso-detalhe-item">📚 8 módulos</span>
+              <span class="curso-detalhe-item">📄 Certificado</span>
+            </div>
+            <div class="curso-meta">
+              <span class="tag">Mais avaliados</span>
+              <span class="stars">⭐ 4,8</span>
+              <span class="reviews">525 avaliações</span>
+            </div>
+            <div class="curso-footer">
+              <a href="#" class="btn-saiba-mais">Saiba mais</a>
+              <div class="curso-preco">
+                <span class="preco-atual">R$49,69</span>
+                <span class="preco-antigo">R$ 70,99</span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Curso 2 -->
+        <article class="curso-card" data-level="intermediate">
+          <div class="curso-img">
+            <img src="img/curso2.png" alt="Python para IA">
+            <span class="badge badge-beginner">Aulas ao vivo</span>
+            <span class="badge badge-parcela">Até 12x sem juros</span>
+          </div>
+          <div class="curso-info">
+            <span class="badge-nivel intermediate">Intermediário</span>
+            <h3>Python para IA</h3>
+            <div class="curso-detalhes">
+              <span class="curso-detalhe-item">🕐 60h</span>
+              <span class="curso-detalhe-item">📚 12 módulos</span>
+              <span class="curso-detalhe-item">📄 Certificado</span>
+            </div>
+            <div class="curso-meta">
+              <span class="tag">Mais vendidos</span>
+              <span class="stars">⭐ 4,7</span>
+              <span class="reviews">1.250 avaliações</span>
+            </div>
+            <div class="curso-footer">
+              <a href="#" class="btn-saiba-mais">Saiba mais</a>
+              <div class="curso-preco">
+                <span class="preco-atual">R$84,69</span>
+                <span class="preco-antigo">R$ 120,99</span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Curso 3 -->
+        <article class="curso-card" data-level="advanced">
+          <div class="curso-img">
+            <img src="img/curso3.png" alt="DevOps & Cloud">
+            <span class="badge badge-beginner">Aulas ao vivo</span>
+            <span class="badge badge-parcela">Até 12x sem juros</span>
+          </div>
+          <div class="curso-info">
+            <span class="badge-nivel advanced">Avançado</span>
+            <h3>DevOps &amp; Cloud</h3>
+            <div class="curso-detalhes">
+              <span class="curso-detalhe-item">🕐 80h</span>
+              <span class="curso-detalhe-item">📚 16 módulos</span>
+              <span class="curso-detalhe-item">📄 Certificado</span>
+            </div>
+            <div class="curso-meta">
+              <span class="tag">Mais avaliados</span>
+              <span class="stars">⭐ 4,8</span>
+              <span class="reviews">1.635 avaliações</span>
+            </div>
+            <div class="curso-footer">
+              <a href="#" class="btn-saiba-mais">Saiba mais</a>
+              <div class="curso-preco">
+                <span class="preco-atual">R$95,89</span>
+                <span class="preco-antigo">R$ 136,99</span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Curso 4 -->
+        <article class="curso-card" data-level="beginner">
+          <div class="curso-img">
+            <img src="img/curso1.png" alt="HTML & CSS do Zero">
+            <span class="badge badge-beginner">Aulas gravadas</span>
+            <span class="badge badge-parcela">Até 12x sem juros</span>
+          </div>
+          <div class="curso-info">
+            <span class="badge-nivel beginner">Iniciante</span>
+            <h3>HTML &amp; CSS do Zero</h3>
+            <div class="curso-detalhes">
+              <span class="curso-detalhe-item">🕐 24h</span>
+              <span class="curso-detalhe-item">📚 6 módulos</span>
+              <span class="curso-detalhe-item">📄 Certificado</span>
+            </div>
+            <div class="curso-meta">
+              <span class="tag">Novo</span>
+              <span class="stars">⭐ 4,9</span>
+              <span class="reviews">180 avaliações</span>
+            </div>
+            <div class="curso-footer">
+              <a href="#" class="btn-saiba-mais">Saiba mais</a>
+              <div class="curso-preco">
+                <span class="preco-atual">R$29,90</span>
+                <span class="preco-antigo">R$ 49,90</span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Curso 5 -->
+        <article class="curso-card" data-level="intermediate">
+          <div class="curso-img">
+            <img src="img/curso2.png" alt="Banco de Dados SQL">
+            <span class="badge badge-beginner">Aulas gravadas</span>
+            <span class="badge badge-parcela">Até 12x sem juros</span>
+          </div>
+          <div class="curso-info">
+            <span class="badge-nivel intermediate">Intermediário</span>
+            <h3>Banco de Dados SQL</h3>
+            <div class="curso-detalhes">
+              <span class="curso-detalhe-item">🕐 36h</span>
+              <span class="curso-detalhe-item">📚 10 módulos</span>
+              <span class="curso-detalhe-item">📄 Certificado</span>
+            </div>
+            <div class="curso-meta">
+              <span class="tag">Popular</span>
+              <span class="stars">⭐ 4,6</span>
+              <span class="reviews">740 avaliações</span>
+            </div>
+            <div class="curso-footer">
+              <a href="#" class="btn-saiba-mais">Saiba mais</a>
+              <div class="curso-preco">
+                <span class="preco-atual">R$59,90</span>
+                <span class="preco-antigo">R$ 89,90</span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Curso 6 -->
+        <article class="curso-card" data-level="advanced">
+          <div class="curso-img">
+            <img src="img/curso3.png" alt="Cibersegurança">
+            <span class="badge badge-beginner">Aulas ao vivo</span>
+            <span class="badge badge-parcela">Até 12x sem juros</span>
+          </div>
+          <div class="curso-info">
+            <span class="badge-nivel advanced">Avançado</span>
+            <h3>Cibersegurança</h3>
+            <div class="curso-detalhes">
+              <span class="curso-detalhe-item">🕐 72h</span>
+              <span class="curso-detalhe-item">📚 14 módulos</span>
+              <span class="curso-detalhe-item">📄 Certificado</span>
+            </div>
+            <div class="curso-meta">
+              <span class="tag">Destaque</span>
+              <span class="stars">⭐ 4,9</span>
+              <span class="reviews">420 avaliações</span>
+            </div>
+            <div class="curso-footer">
+              <a href="#" class="btn-saiba-mais">Saiba mais</a>
+              <div class="curso-preco">
+                <span class="preco-atual">R$109,90</span>
+                <span class="preco-antigo">R$ 159,90</span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-final">
+    <div class="container cta-inner">
+      <h2>Não encontrou o que procura?</h2>
+      <a href="contato.html" class="btn-primary">Fale conosco</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="img/logo.png" alt="ProLuz" height="28">
+        <p class="footer-tagline">Conhecimento que te leva mais longe.</p>
+      </div>
+      <div class="footer-cols">
+        <div>
+          <h5>Navegação</h5>
+          <a href="index.html">Home</a>
+          <a href="sobre.html">Sobre</a>
+          <a href="cursos.html">Cursos</a>
+          <a href="contato.html">Contato</a>
+        </div>
+        <div>
+          <h5>Recursos</h5>
+          <a href="#">Termos de uso</a>
+          <a href="#">FAQ</a>
+          <a href="#">Documentação</a>
+        </div>
+        <div>
+          <h5>Contato</h5>
+          <a href="#">Blog/Artigos</a>
+          <p>Email: contato@proluz.com</p>
+          <p>Whatsapp: (xx) 9xxx-xxxx</p>
+          <p>Redes Sociais:</p>
+          <div class="social-icons">
+            <a href="#" aria-label="Instagram">📷</a>
+            <a href="#" aria-label="TikTok">🎵</a>
+            <a href="#" aria-label="Facebook">📘</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 ProLuz — Todos os direitos reservados</p>
+    </div>
+  </footer>
+
+  <script>
+    // Mobile menu
+    const hamburger = document.querySelector('.hamburger');
+    const nav = document.querySelector('.nav-desktop');
+    hamburger.addEventListener('click', () => {
+      nav.classList.toggle('open');
+      hamburger.classList.toggle('active');
+    });
+
+    // Filtro de cursos
+    const filtros = document.querySelectorAll('.filtro-btn');
+    const cards = document.querySelectorAll('.curso-card');
+
+    filtros.forEach(btn => {
+      btn.addEventListener('click', () => {
+        // Atualiza botão ativo
+        filtros.forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+
+        const filtro = btn.dataset.filter;
+
+        cards.forEach(card => {
+          if (filtro === 'todos' || card.dataset.level === filtro) {
+            card.style.display = '';
+          } else {
+            card.style.display = 'none';
+          }
+        });
+      });
+    });
+  </script>
+</body>
+</html>

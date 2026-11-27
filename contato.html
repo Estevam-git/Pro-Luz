@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contato — ProLuz</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Top Banner -->
+  <div class="top-banner">
+    <p>Comece agora com 60% off 🔥</p>
+  </div>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">
+        <img src="img/logo.png" alt="ProLuz" height="32">
+      </a>
+      <nav class="nav-desktop">
+        <a href="index.html">Home</a>
+        <a href="sobre.html">Sobre</a>
+        <a href="cursos.html">Cursos</a>
+        <a href="contato.html" class="active">Contato</a>
+      </nav>
+      <div class="header-actions">
+        <a href="login.php" class="btn-login">Login</a>
+        <a href="registrar.php" class="btn-register">Registrar</a>
+      </div>
+      <button class="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Page Banner -->
+  <section class="page-banner">
+    <div class="container">
+      <h1>Contato</h1>
+      <p>Estamos aqui para te ajudar</p>
+    </div>
+  </section>
+
+  <!-- Formulário + Info -->
+  <section class="contato-section">
+    <div class="container contato-grid">
+
+      <!-- Formulário -->
+      <div class="contato-form">
+        <h2>Envie sua <span class="highlight">mensagem</span></h2>
+        <p>Preencha o formulário e retornaremos em até 24 horas.</p>
+
+        <div class="form-group">
+          <label for="nome" class="required">Nome completo</label>
+          <input type="text" id="nome" name="nome" placeholder="Seu nome completo" required>
+        </div>
+
+        <div class="form-group">
+          <label for="email" class="required">E-mail</label>
+          <input type="email" id="email" name="email" placeholder="seuemail@exemplo.com" required>
+        </div>
+
+        <div class="form-group">
+          <label for="telefone">Telefone</label>
+          <input type="tel" id="telefone" name="telefone" placeholder="(xx) 9xxxx-xxxx">
+        </div>
+
+        <div class="form-group">
+          <label for="assunto" class="required">Assunto</label>
+          <select id="assunto" name="assunto" required>
+            <option value="" disabled selected>Selecione o assunto</option>
+            <option value="cursos">Dúvidas sobre cursos</option>
+            <option value="matricula">Matrícula</option>
+            <option value="financeiro">Financeiro</option>
+            <option value="suporte">Suporte técnico</option>
+            <option value="outro">Outro</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="mensagem" class="required">Mensagem</label>
+          <textarea id="mensagem" name="mensagem" placeholder="Escreva sua mensagem aqui..." required></textarea>
+        </div>
+
+        <button type="button" class="btn-submit" onclick="alert('Mensagem enviada com sucesso! Entraremos em contato em breve.')">Enviar mensagem</button>
+      </div>
+
+      <!-- Info de Contato -->
+      <div class="contato-info">
+        <h2>Informações</h2>
+
+        <div class="info-item">
+          <div class="info-icon">📧</div>
+          <div>
+            <h4>E-mail</h4>
+            <p>contato@proluz.com</p>
+          </div>
+        </div>
+
+        <div class="info-item">
+          <div class="info-icon">📱</div>
+          <div>
+            <h4>WhatsApp</h4>
+            <p>(62) 9xxxx-xxxx</p>
+          </div>
+        </div>
+
+        <div class="info-item">
+          <div class="info-icon">🕐</div>
+          <div>
+            <h4>Horário de atendimento</h4>
+            <p>Segunda a sexta, 8h às 18h</p>
+          </div>
+        </div>
+
+        <div class="info-item">
+          <div class="info-icon">📍</div>
+          <div>
+            <h4>Endereço</h4>
+            <p>Goiânia, GO — Brasil</p>
+          </div>
+        </div>
+
+        <div class="mapa-container">
+          📍 Mapa da localização (placeholder)
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="faq-section">
+    <div class="container">
+      <h2>Perguntas <span class="highlight">frequentes</span></h2>
+      <div class="faq-list">
+
+        <div class="faq-item open">
+          <button class="faq-question">
+            Como faço minha matrícula?
+            <span class="faq-arrow">▼</span>
+          </button>
+          <div class="faq-answer">
+            <p>Basta escolher o curso desejado na página de cursos, clicar em "Saiba mais" e seguir as instruções de pagamento. Você receberá o acesso por e-mail em até 24 horas.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            Os certificados são reconhecidos?
+            <span class="faq-arrow">▼</span>
+          </button>
+          <div class="faq-answer">
+            <p>Sim! Nossos certificados são reconhecidos pelo mercado e podem ser adicionados ao seu perfil profissional. Emitimos certificados digitais após a conclusão de cada curso.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            Posso parcelar o pagamento?
+            <span class="faq-arrow">▼</span>
+          </button>
+          <div class="faq-answer">
+            <p>Sim! Aceitamos cartão de crédito em até 12x sem juros, além de boleto bancário e PIX à vista com desconto especial.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            Tenho acesso vitalício ao conteúdo?
+            <span class="faq-arrow">▼</span>
+          </button>
+          <div class="faq-answer">
+            <p>Sim! Após a matrícula, você tem acesso vitalício a todo o conteúdo do curso, incluindo atualizações futuras que forem adicionadas.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            Como funciona o suporte de mentores?
+            <span class="faq-arrow">▼</span>
+          </button>
+          <div class="faq-answer">
+            <p>Cada curso conta com mentores disponíveis via fórum e chat para tirar dúvidas, revisar projetos e orientar sua evolução profissional.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="img/logo.png" alt="ProLuz" height="28">
+        <p class="footer-tagline">Conhecimento que te leva mais longe.</p>
+      </div>
+      <div class="footer-cols">
+        <div>
+          <h5>Navegação</h5>
+          <a href="index.html">Home</a>
+          <a href="sobre.html">Sobre</a>
+          <a href="cursos.html">Cursos</a>
+          <a href="contato.html">Contato</a>
+        </div>
+        <div>
+          <h5>Recursos</h5>
+          <a href="#">Termos de uso</a>
+          <a href="#">FAQ</a>
+          <a href="#">Documentação</a>
+        </div>
+        <div>
+          <h5>Contato</h5>
+          <a href="#">Blog/Artigos</a>
+          <p>Email: contato@proluz.com</p>
+          <p>Whatsapp: (xx) 9xxx-xxxx</p>
+          <p>Redes Sociais:</p>
+          <div class="social-icons">
+            <a href="#" aria-label="Instagram">📷</a>
+            <a href="#" aria-label="TikTok">🎵</a>
+            <a href="#" aria-label="Facebook">📘</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 ProLuz — Todos os direitos reservados</p>
+    </div>
+  </footer>
+
+  <script>
+    // Mobile menu
+    const hamburger = document.querySelector('.hamburger');
+    const nav = document.querySelector('.nav-desktop');
+    hamburger.addEventListener('click', () => {
+      nav.classList.toggle('open');
+      hamburger.classList.toggle('active');
+    });
+
+    // FAQ accordion
+    document.querySelectorAll('.faq-question').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const item = btn.parentElement;
+        // Fecha os outros
+        document.querySelectorAll('.faq-item').forEach(other => {
+          if (other !== item) other.classList.remove('open');
+        });
+        // Abre/fecha o clicado
+        item.classList.toggle('open');
+      });
+    });
+  </script>
+</body>
+</html>
